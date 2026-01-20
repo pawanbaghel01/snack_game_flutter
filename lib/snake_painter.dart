@@ -17,6 +17,7 @@ class SnakePainter extends CustomPainter {
   });
 
   @override
+  
   void paint(Canvas canvas, Size size) {
     final paintBg = Paint()..color = Colors.black87;
     canvas.drawRect(Offset.zero & size, paintBg);
